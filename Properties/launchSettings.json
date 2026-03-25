@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Verifica_matrici_fila_B": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
